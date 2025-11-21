@@ -1,0 +1,13 @@
+The place Kelise described is a street with many buildings and shops. There is also a train station along the street. The buildings are different colors and shapes
+
+Reflection on how accurately I executed the description:
+I think my p5.js sketch shows the street pretty well. I drew multiple buildings,  and the train station. Some details, like the windows,doors,garage , are not perfect, but the main idea is clear.
+
+Reflection on the limitations of my knowledge of p5:
+This is the first time making a whole scene using p5.js or "programming" by myself. Honestly, it is fun, but so confusing. I am really bad at math so it took me forever to understand how it works, im sure there was an easist way to do it but i did it with the way i feel comfortable with!
+
+How I felt executing the project:
+At first, I felt stressed because I wasn’t sure how to start. But when I added colors and shapes, it became more fun. I liked seeing the street come together step by step.
+
+Any other reflections I have:
+I realized p5.js gives a lot of freedom to create, but it also requires patience. Next time I want to try adding more.
